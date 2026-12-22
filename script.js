@@ -14,3 +14,18 @@ for (let i = 0; i < rows; i++) {
         row.appendChild(cell);
     }
 }
+
+const cell = document.querySelectorAll("#cell");
+
+function createCellEvent() {
+    for (let i = 0; i < cell.length; i++) {
+        cell[i].addEventListener("mouseover", (event) => {
+            cell[i].style.backgroundColor = "#f0f0f0";
+        });
+        cell[i].addEventListener("mouseout", (event) => {
+            cell[i].style.backgroundColor = "#26262b";
+        });
+    }
+}
+
+createCellEvent();
