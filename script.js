@@ -27,13 +27,21 @@ function deleteGrid() {
     }
 }
 
+function randomColor() {
+    let r = Math.random() * 255;
+    let g = Math.random() * 255;
+    let b = Math.random() * 255;
+
+    return "rgb(" +  r + "," + g + "," + b + ")";
+}
+
 function createCellEvent() {
     cell = document.querySelectorAll("#cell");
     row = document.querySelectorAll("#row");
 
     for (let i = 0; i < cell.length; i++) {
         cell[i].addEventListener("mouseover", (event) => {
-            cell[i].style.backgroundColor = "#f0f0f0";
+            cell[i].style.backgroundColor = randomColor();
         });
     }
 }
