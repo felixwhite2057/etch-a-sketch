@@ -22,9 +22,6 @@ function createCellEvent() {
         cell[i].addEventListener("mouseover", (event) => {
             cell[i].style.backgroundColor = "#f0f0f0";
         });
-        cell[i].addEventListener("mouseout", (event) => {
-            cell[i].style.backgroundColor = "#26262b";
-        });
     }
 }
 
